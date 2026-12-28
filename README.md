@@ -95,3 +95,5 @@ That's it. Search for a song and enjoy audio at up to **320 kbps**. Tracks witho
 Based on [JioSaavn API by Sumit Kolhe](https://github.com/sumitkolhe/jiosaavn-api), adapted for Echo Music and Cloudflare Workers. This is an unofficial JioSaavn extension; Cloudflare usage limits apply.
 
 Licensed under [MIT](LICENSE).
+
+Deployed using Cloudflare Workers.
